@@ -1,0 +1,647 @@
+// 2026, Celeslyn Adrenalin
+// Use it appropriately, don't abuse it
+
+{
+  "maintop":"ainns",
+  "articles": [
+    
+  {
+    "id": "scam-iv",
+    "title": "Penipuan Joki",
+    "category": "scam-info",
+    "excerpt": "Laporan mengenai dugaan penipuan, pengambilalihan akun (HB), dan aktivitas mencurigakan oleh terduga pelaku bernama Manisih atau Varka Scamer. Kasus mencakup kronologi di GC Barbie Hoyoverse, Teyvat Hangout, dan Teyvat Verse dengan pola modus berupa jasa joki, penjualan akun murah, permintaan akses akun, hingga dugaan pemerasan pengembalian akun.",
+    "image": "file/info-4.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Penipuan",
+      "Hackback",
+      "Akun Game",
+      "Joki",
+      "Scam"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: Manisih, Varka Scamer\nNomor Terkait: 1706\nStatus: Tinggi, mempromosikan grup ke orang lain\nJumlah Kasus: 3"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/18Nv11R6aMEFHqjijAcqDoUgiuQO3itcV\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+    "id": "scam-v",
+    "title": "Penyalahgunaan Data",
+    "category": "scam-info",
+    "excerpt": "Laporan lanjutan mengenai dugaan penipuan, pengambilalihan akun Genshin Impact, serta penyalahgunaan identitas pribadi oleh terduga pelaku bernama Manisih atau Varka Scamer. Kasus kali ini mencakup grup HoyoFams dan Player Penghuni Teyvat dengan modus perekrutan worker, permintaan kode verifikasi berulang, pengambilan data identitas seperti KTP dan foto wajah, hingga dugaan ancaman penyebaran identitas korban.",
+    "image": "file/info-5.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Penipuan",
+      "Hackback",
+      "Penyalahgunaan Identitas",
+      "Joki",
+      "Scam"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: Manisih, Varka Scamer\nNomor Terkait: 1706\nStatus: Sangat Tinggi, menyalahgunakan Data Pribadi\nJumlah Kasus: 2"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/1y_v_PqT3CY1KLukhcPcTl_Sok2iuDS-d\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+    "id": "scam-vi",
+    "title": "Penipuan Robux",
+    "category": "scam-info",
+    "excerpt": "Laporan mengenai dugaan penipuan top up Robux oleh store bernama Robux Store atau Robux Scamer. Korban awalnya menemukan nomor WhatsApp store melalui komentar TikTok dan melakukan transaksi top up Roblox. Setelah korban mentransfer uang sebesar 100 ribu rupiah, pelaku sempat berjanji akan mengembalikan dana dalam waktu satu minggu. Namun saat korban menagih janji tersebut, pelaku justru mengganti foto profil menjadi gambar botak dan tidak memberikan pengembalian dana.",
+    "image": "file/info-6.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Penipuan",
+      "Top Up",
+      "Roblox",
+      "Scam",
+      "Store"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: Robux Store, Robux Scamer\nNomor Terkait: 3659\nStatus: Sedang, tetapi finansial terdampak\nJumlah Kasus: 1"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/1sR1wTf1GGES6nU70qlQcna3gtJ9l0CYi\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+    "id": "scam-vii",
+    "title": "Penipuan Joki Gratis",
+    "category": "scam-info",
+    "excerpt": "Laporan mengenai dugaan penipuan berkedok jasa joki gratis oleh pelaku bernama Velza_Joki atau Fahhhh. Korban awalnya tertarik setelah melihat promosi jasa joki di grup beserta testimoni dan penawaran harga murah. Setelah akun diberikan untuk jasa spiral abyss, korban kehilangan akses akun dan diduga akun telah diambil alih. Berdasarkan informasi dari perangkat login, akun terdeteksi aktif pada perangkat Asus ROG 7 Series dengan lokasi Kalimantan Selatan.",
+    "image": "file/info-7.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Penipuan",
+      "Joki",
+      "Hackback",
+      "Akun Game",
+      "Scam"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: Velza_Joki, Fahhhh\nNomor Terkait: 45773\nStatus: Tinggi, besar kemungkinan diambil\nJumlah Kasus: 1"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/1IYg4FJ6-AvfkmtqcHeDdiB3VHsDT-dDL\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+    "id": "scam-viii",
+    "title": "Penyalahgunaan Data",
+    "category": "scam-info",
+    "excerpt": "Laporan mengenai dugaan penyalahgunaan akun dan data pribadi terhadap seorang worker joki. Korban awalnya direkrut sebagai worker dan kemudian ditawari welkin dengan syarat login akun. Setelah akses diberikan, pelaku diduga mengambil data pribadi korban seperti alamat rumah, foto keluarga, dan kartu peserta, lalu meminta uang tebusan.",
+    "image": "file/info-8.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Penipuan",
+      "Penyalahgunaan Identitas",
+      "Joki",
+      "Hackback",
+      "Scam"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: Scamm cengeng\nNomor Terkait: 7311\nStatus: Sangat tinggi, pelaku melawan hukum negara\nJumlah Kasus: 1"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/1fVc2t3vF3vX_ZcByaaqQetW-u2gn5rVv\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+    "id": "scam-ix",
+    "title": "Penyalahgunaan Pricelist",
+    "category": "scam-info",
+    "excerpt": "Laporan mengenai dugaan penyalahgunaan pricelist, testimoni, dan identitas store joki milik orang lain oleh beberapa nomor yang diduga terhubung dengan pelaku scam sebelumnya. Modus yang digunakan berupa penggunaan screenshot testimoni, pricelist, serta akun TikTok milik store asli untuk meyakinkan calon korban, terutama orang awam yang belum memahami sistem jasa joki dan transaksi akun game.",
+    "image": "file/info-9.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Penipuan",
+      "Penyalahgunaan Identitas",
+      "Joki",
+      "Testimoni Palsu",
+      "Scam"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: Varka, Scam Joki\nNomor Terkait: 9354, 1706, 4955, ....\nStatus: Sedang, tetapi toko asli yang bersangkutan akan terdampak\nJumlah Kasus: 1"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/12PYpvmnIHUbtVdiTU4vQJmC38enh3fx1\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+    "id": "scam-x",
+    "title": "Penipuan JB",
+    "category": "scam-info",
+    "excerpt": "Laporan mengenai dugaan penipuan transaksi jual beli akun Genshin Impact. Pelaku menawarkan akun endgame dengan harga murah dan meminta pembayaran terlebih dahulu sebelum memberikan data akun. Setelah korban mentransfer uang sebesar 370 ribu rupiah, pelaku langsung memblokir korban.",
+    "image": "file/info-10.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Penipuan",
+      "Jual Akun",
+      "Akun Game",
+      "Scam"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: Scamm akun\nNomor Terkait: 9344\nStatus: Sedang, tetapi finansial terdampak sangat tinggi\nJumlah Kasus: 1"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/1KERusBoPFAF01EO_w8_42U6oDZ_Zq6yn\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+    "id": "scam-xi",
+    "title": "Penipuan Grup",
+    "category": "scam-info",
+    "excerpt": "Laporan mengenai dugaan jaringan penipuan akun game yang melibatkan beberapa grup jual beli akun dengan admin berbeda namun memiliki pola, profil, dan aktivitas yang serupa. Kasus mencakup sedikitnya enam korban dengan modus berupa penjualan akun murah, DP akun, rekber palsu, hingga dugaan hackback akun setelah transaksi selesai.",
+    "image": "file/info-11.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Penipuan",
+      "Jual Akun",
+      "Hackback",
+      "Grup Scam",
+      "Scam"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: Waguri, Chiku, Victoria, Ayato, Zania\nNomor Terkait: 426, 4985\nStatus: Tinggi, tapi arus transaksi bolak balik\nJumlah Kasus: 6"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/1c53EmBF1Z5OiwYRTPQIUPCwvEaSwb5Lp\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+    "id": "scam-xii",
+    "title": "Rekber Komplotan",
+    "category": "scam-info",
+    "excerpt": "Laporan mengenai dugaan penipuan barter akun menggunakan jasa rekber palsu. Pelaku mengajak korban melakukan barter akun dan menyarankan penggunaan rekber agar terlihat aman, namun admin rekber diduga bekerja sama dengan pelaku sehingga akun korban berhasil diambil alih.",
+    "image": "file/info-12.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Penipuan",
+      "Rekber Palsu",
+      "Barter Akun",
+      "Scam"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: Pelaku barter, Komplotan Atmin Rekber\nNomor Terkait: 7151, 6053\nStatus: Tinggi, akun korban diambil\nJumlah Kasus: 1"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/1rnAPqVhHrRE9gE_MFhXlqKryJo9AObte\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+    "id": "scam-xiii",
+    "title": "Modus Pembayaran",
+    "category": "scam-info",
+    "excerpt": "Laporan mengenai dugaan penipuan jual akun dengan modus tambahan pembayaran. Pelaku menawarkan akun dengan alasan sibuk kuliah dan membutuhkan uang, lalu meminta tambahan dana setelah transaksi selesai dengan alasan membayar hutang. Setelah korban mengirim tambahan uang, akun yang dijanjikan ternyata tidak terhubung dan korban diblokir.",
+    "image": "file/info-13.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Penipuan",
+      "Jual Akun",
+      "Scam",
+      "Akun Game"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: Tidak diketahui\nNomor Terkait: 2661\nStatus: Tinggi, kategori pemerasan\nJumlah Kasus: 1"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/1VAri8HPGwQ-dBiRUAB4eWcQmbsIsJXsX\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+    "id": "scam-xiv",
+    "title": "Penipuan Top Up",
+    "category": "scam-info",
+    "excerpt": "Laporan mengenai dugaan penipuan top up Welkin dengan modus promo mingguan murah. Pelaku awalnya meminta UID, lalu mengarahkan transaksi melalui login akun dengan alasan stok promo habis. Setelah korban memberikan email, password, dan kode OTP, akun korban diambil alih dan diminta uang tebusan.",
+    "image": "file/info-14.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Penipuan",
+      "Top Up",
+      "Welkin",
+      "Hackback",
+      "Scam"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: Shoo, Vyrza Riezqia Raka\nNomor Terkait: 2891\nStatus: Tinggi, normal nya top up via UID\nJumlah Kasus: 1"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/13zK5oueDPGJhoM4C6xZwCncs8v5KDauI\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+    "id": "scam-xv",
+    "title": "Penipuan Rekrut",
+    "category": "scam-info",
+    "excerpt": "Laporan mengenai dugaan penipuan berkedok perekrutan worker joki. Pelaku menawarkan sistem bagi hasil kepada korban dan memberikan pekerjaan joki menggunakan akun yang diduga milik pelaku sendiri. Korban menduga adanya manipulasi customer, pembagian hasil yang tidak dibayarkan, serta aktivitas login mencurigakan selama proses joki berlangsung.",
+    "image": "file/info-15.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Penipuan",
+      "Worker Joki",
+      "Joki",
+      "Scam"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: Ali suka joki, Ali A.\nNomor Terkait: 2771\nStatus: Sedang, tetapi diduga dibawah umur\nJumlah Kasus: 1"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/16kc81qjBqIX8yOOLsCvVbvC5ywDu1PHm\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+    "id": "scam-xvi",
+    "title": "Penipuan JB",
+    "category": "scam-info",
+    "excerpt": "Laporan mengenai dugaan penipuan penjualan akun reroll Genshin Impact dengan item Intertwined Fate (IF). Pelaku sebelumnya sempat memberikan akun gratis untuk membangun kepercayaan korban, kemudian menawarkan akun reroll IF dengan harga murah. Setelah korban melakukan transfer, pelaku memberikan email Microsoft dan password yang salah lalu memblokir korban dari kedua nomor yang digunakan.",
+    "image": "file/info-16.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Penipuan",
+      "Jual Akun",
+      "Reroll IF",
+      "Genshin Impact",
+      "Scam"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: Jual If Scamm\nNomor Terkait: 3195\nStatus: Sedang, dengan catatan tidak diperbolehkan membeli akun reroll\nJumlah Kasus: 1"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/1RYGLqV7Yy1cudvyaucctwSUqPmmIRxh3\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+    "id": "scam-xvii",
+    "title": "HB Akun",
+    "category": "scam-info",
+    "excerpt": "Laporan mengenai dugaan hackback akun setelah transaksi jual beli selesai. Pelaku menawarkan akun dengan harga murah dan alasan jual cepat. Setelah akun berhasil masuk ke pembeli, keesokan harinya akun diduga diambil kembali oleh pelaku tanpa tanggapan lebih lanjut.",
+    "image": "file/info-17.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Hackback",
+      "Jual Akun",
+      "Scam",
+      "Akun Game"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: HB Akun\nNomor Terkait: 9677\nStatus: Tinggi, Finansial dan Data Terpengaruh\nJumlah Kasus: 1"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/1itMkSzf0jFIyxtjX9D54LC_x3EbcgXvJ\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+    "id": "scam-xviii",
+    "title": "Pengambilalihan Akun",
+    "category": "scam-info",
+    "excerpt": "Laporan mengenai dugaan pengambilalihan akun Genshin Impact yang kemudian dijual kembali melalui grup jual beli akun. Korban mengaku akun tiba-tiba mengalami reset berulang kali dan tidak dapat diakses. Setelah melakukan penelusuran, korban menemukan bahwa akun miliknya telah diperjualbelikan di grup JB oleh terduga pelaku. Pelaku kemudian tidak memberikan tanggapan meskipun telah dihubungi oleh korban, pembeli akun, maupun admin grup.",
+    "image": "file/info-18.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Penipuan",
+      "Hackback",
+      "Jual Akun",
+      "Akun Game",
+      "Scam"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: Irfan M.S\nNomor Terkait: 8678\nStatus: Sedang, besar kemungkinan berlanjut\nJumlah Kasus: 1"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/13I7QaNkVXDYX99IaGhRZCKSb5zqdvlhR\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+    "id": "scam-xix",
+    "title": "HB Akun JB",
+    "category": "scam-info",
+    "excerpt": "Laporan mengenai dugaan hackback (HB) akun Genshin Impact setelah transaksi jual beli selesai. Pelaku menawarkan akun dengan harga yang terus diturunkan hingga menarik minat korban. Setelah transaksi berhasil dan akun digunakan korban selama sekitar satu hingga dua minggu tanpa kendala, akun tersebut tiba-tiba login di perangkat lain dan diduga diambil kembali. Berdasarkan informasi dari komunitas jual beli akun, pelaku diduga memiliki riwayat menjual akun hasil hackback kepada pembeli lain.",
+    "image": "file/info-19.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Hackback",
+      "Jual Akun",
+      "Akun Game",
+      "Genshin Impact",
+      "Scam"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: Asep starter, gujejes :v\nNomor Terkait: 7484\nStatus: Tinggi, kemungkinan berlanjut selanjutnya\nJumlah Kasus: 1"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/1JBtIu1eU73n6ycosxYxp14Z5t-NOzXF9\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+    "id": "scam-xxr",
+    "title": "Revisi dan Klarifikasi",
+    "category": "scam-info",
+    "excerpt": "Pembaruan dan klarifikasi terhadap Kasus Bagian 20. Berdasarkan informasi terbaru, pihak admin store yang sebelumnya disebut dalam laporan tidak terbukti terlibat dalam dugaan pengambilalihan akun. Setelah dilakukan koordinasi lanjutan, diketahui bahwa dugaan pelanggaran dilakukan oleh pihak worker secara individu. Pihak admin store kemudian membantu proses pemulihan akun korban, melakukan koordinasi dengan pihak terkait, serta memberikan penggantian kerugian kepada korban. Akun yang sebelumnya hilang telah berhasil kembali kepada pemilik aslinya melalui bantuan pihak admin store.",
+    "image": "file/info-20r.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Klarifikasi",
+      "Revisi Kasus",
+      "Joki",
+      "Akun Game"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: Safitri Worker\nNomor Terkait: 2640\nStatus: Kasus Direvisi\nJumlah Kasus: 1\nReferensi Kasus: 20"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/1_55ayTWpSHpgOAUZsqxh0Y-5gO8v3RsY\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+    "id": "scam-xxi",
+    "title": "Dugaan Rekber Palsu",
+    "category": "scam-info",
+    "excerpt": "Laporan mengenai dugaan penipuan menggunakan jasa rekber palsu dalam transaksi jual beli akun Genshin Impact. Korban awalnya menawarkan akun melalui TikTok dan kemudian dihubungi oleh calon pembeli yang langsung mengarahkan transaksi ke sebuah grup rekber tanpa kesepakatan rekber sebelumnya. Dalam proses transaksi, admin rekber meminta biaya safety kepada seller dan buyer. Korban kemudian diminta melakukan beberapa kali pembayaran tambahan dengan berbagai alasan, termasuk biaya limit sebelum dana dapat dicairkan. Korban menduga buyer dan admin rekber bekerja sama karena buyer terus mendesak korban untuk melakukan pembayaran tambahan serta mengeluarkan pihak yang mencoba membantu menjelaskan situasi di dalam grup transaksi.",
+    "image": "file/info-21.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Penipuan",
+      "Rekber Palsu",
+      "Jual Beli Akun",
+      "Akun Game",
+      "Scam"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: Admin Rekber, Buyer\nNomor Terkait: 0626, 7427\nStatus: Tinggi, diharapkan hati-hati\nJumlah Kasus: 1"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/1HIf6nKi2mENgN-95MBrtVIgN-K4WVmjP\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+    "id": "scam-xxii",
+    "title": "Dugaan Rekber Palsu",
+    "category": "scam-info",
+    "excerpt": "Laporan mengenai dugaan penipuan dalam transaksi jual beli akun Genshin Impact yang melibatkan pihak buyer dan admin rekber. Korban menawarkan akun sekundernya kepada seseorang yang mengaku sedang mencari akun Genshin Impact dan kemudian menyepakati harga sebesar 600 ribu rupiah. Transaksi dilakukan menggunakan jasa middleman (MC/rekber) yang disarankan oleh pihak pembeli. Setelah korban menyerahkan data dan bukti yang diminta dalam proses transaksi, korban justru diblokir oleh pihak yang diduga sebagai pelaku dan dikeluarkan dari grup rekber. Korban menduga buyer dan pihak rekber bekerja sama untuk mengambil akun tanpa menyelesaikan pembayaran sebagaimana yang telah disepakati.",
+    "image": "file/info-22.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Penipuan",
+      "Rekber Palsu",
+      "Jual Akun",
+      "Akun Game",
+      "Scam"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: Grezz, Komplotan\nNomor Terkait: 0859, 21491\nStatus: Tinggi\nJumlah Kasus: 1"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/1r_2BQpKQnFiEfBXu_bDAk9pNJouCt7nu\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+    "id": "scam-xxiii",
+    "title": "Dugaan Penipuan Akun",
+    "category": "scam-info",
+    "excerpt": "Laporan mengenai dugaan penipuan jual beli akun Genshin Impact yang berlanjut menjadi pemerasan terhadap korban. Pelaku menawarkan akun dengan spesifikasi yang menarik dan menerima pembayaran sebesar 250 ribu rupiah dari korban. Setelah pembayaran dilakukan, pelaku menunda penyerahan akun dengan alasan akun masih mengalami kendala teknis. Pada hari berikutnya, pelaku diduga meminta korban melakukan panggilan video dengan syarat tertentu sebelum akun diberikan. Setelah memperoleh rekaman yang bersifat pribadi dari korban, pelaku diduga melakukan ancaman penyebaran video dan meminta korban mengirimkan uang tambahan sebesar 400 ribu rupiah serta mencari calon pembeli atau pelanggan baru. Kasus ini diduga memiliki keterkaitan dengan beberapa laporan sebelumnya yang menggunakan identitas dan pola serupa.",
+    "image": "file/info-23.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Penipuan",
+      "Pemerasan",
+      "Jual Akun",
+      "Penyalahgunaan Data Pribadi",
+      "Scam"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: Varka (No telp baru)\nNomor Terkait: 7133\nStatus: Tinggi, pelaku yang sama\nJumlah Kasus: 1"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/1NPN8A5lwqKA-JxvyyoU7oe-obDTXfOp-\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+    "id": "scam-xxiv",
+    "title": "Dugaan Rekber Palsu",
+    "category": "scam-info",
+    "excerpt": "Laporan mengenai dugaan penipuan yang melibatkan pihak buyer dan admin rekber dalam transaksi jual beli akun game. Korban awalnya dihubungi melalui TikTok oleh seseorang yang berminat membeli akun dengan harga 220 ribu rupiah. Setelah komunikasi berpindah ke WhatsApp, korban dimasukkan ke dalam grup yang berisi buyer dan pihak ketiga yang berperan sebagai admin rekber. Korban kemudian mengikuti arahan transaksi dan menyerahkan akun kepada pembeli setelah diperlihatkan bukti transfer. Setelah akun berpindah tangan, korban justru diminta melakukan pembayaran tambahan kepada admin rekber dengan alasan dana transaksi akan dicairkan bersamaan dengan pengembalian biaya tersebut. Ketika korban mencoba membatalkan transaksi, permintaan tersebut ditolak. Selanjutnya korban kembali diminta memberikan data akun dan melakukan pembayaran tambahan dengan alasan teknis terkait aplikasi yang digunakan oleh pihak rekber. Korban menduga buyer dan admin rekber bekerja sama dalam menjalankan modus tersebut.",
+    "image": "file/info-24.png",
+    "readTime": "Kategori Info Penipu",
+    "updated": "2026-08-01",
+    "tags": [
+      "Penipuan",
+      "Rekber Palsu",
+      "Jual Akun",
+      "Akun Game",
+      "Scam"
+    ],
+    "sections": [
+      {
+        "id": "pelaku",
+        "heading": "Pelaku",
+        "body": "Nama: Buyer, Admin Rekber\nNomor Terkait: 7872, 0556\nStatus: Tinggi\nJumlah Kasus: 1"
+      },
+      {
+        "id": "Link",
+        "heading": "Tautan Drive",
+        "body": "https://drive.google.com/drive/folders/1BzIXPALTUdj2wi18-xJdKYeKdR8m2uFs\nTautan ini termasuk aman."
+      }
+    ]
+  },
+  {
+  "id": "scam-xxv",
+  "title": "Penipuan Joki",
+  "category": "scam-info",
+  "excerpt": "Laporan mengenai dugaan penipuan jasa joki Genshin Impact. Korban awalnya mencari jasa joki dan menerima tawaran dari pelaku untuk menyelesaikan target sebesar 40 Intertwined Fate (IF). Pelaku meminta pembayaran di muka dengan janji proses akan dilakukan pada malam hari. Setelah korban melakukan transfer, pelaku diduga menghilang tanpa memberikan layanan yang dijanjikan. Korban beruntung tidak memberikan akses akun Google sehingga akun utama tidak ikut terdampak. Korban juga menyimpan informasi pembayaran dan akun terkait sebagai bukti tambahan.",
+  "image": "file/info-25.png",
+  "readTime": "Kategori Info Penipu",
+  "updated": "2026-08-01",
+  "tags": [
+    "Penipuan",
+    "Joki",
+    "Genshin Impact",
+    "Akun Game",
+    "Scam"
+  ],
+  "sections": [
+    {
+      "id": "pelaku",
+      "heading": "Pelaku",
+      "body": "Nama: Sand Drone Joki, Hendriek Gerard\nNomor Terkait: 5697, 5320\nStatus: Sedang, kerugian finansial dilaporkan\nJumlah Kasus: 1"
+    },
+    {
+      "id": "Link",
+      "heading": "Tautan Drive",
+      "body": "https://drive.google.com/drive/folders/1fPdr_MfKBMWItg0bzxMGYhNFUN6n_yAa\nTautan ini termasuk aman."
+    }
+  ]
+},
+{
+  "id": "info-edu",
+  "title": "Pentingnya Waspada Terhadap Tautan dan Video Berbahaya",
+  "category": "info-edu",
+  "excerpt": "Perkembangan teknologi dan internet memberikan banyak manfaat dalam kehidupan sehari-hari. Namun, di balik kemudahan tersebut terdapat berbagai ancaman siber yang dapat merugikan pengguna, salah satunya melalui tautan (link), video, atau situs web berbahaya yang disebarkan melalui media sosial, pesan instan, email, maupun platform lainnya. Tautan berbahaya sering kali dibuat menyerupai situs resmi untuk mengelabui korban. Ketika seseorang mengakses tautan tersebut, pelaku dapat berupaya mencuri informasi pribadi seperti nama lengkap, alamat, nomor telepon, kata sandi, data perbankan, kode OTP, hingga informasi akun media sosial. Dalam beberapa kasus, tautan berbahaya juga dapat mengarahkan pengguna untuk mengunduh perangkat lunak berbahaya (malware) yang mampu mengakses data di perangkat tanpa izin. Selain itu, video atau konten yang dibagikan melalui tautan mencurigakan dapat digunakan sebagai sarana penipuan. Pelaku biasanya memanfaatkan rasa penasaran, hadiah palsu, berita sensasional, atau informasi yang sedang viral untuk mendorong korban mengklik tautan tertentu. Setelah tautan dibuka, korban dapat diarahkan ke halaman palsu yang meminta data pribadi atau melakukan tindakan yang membahayakan keamanan akun dan perangkat. Untuk melindungi diri dari ancaman tersebut, masyarakat dianjurkan untuk selalu memeriksa keaslian alamat situs web, tidak mengklik tautan dari sumber yang tidak dikenal, tidak membagikan kode OTP kepada siapa pun, serta menggunakan kata sandi yang kuat dan unik. Pengguna juga disarankan untuk mengaktifkan autentikasi dua faktor (2FA) dan memastikan perangkat lunak keamanan selalu diperbarui. Kesadaran dan kehati-hatian dalam menggunakan internet merupakan langkah penting untuk menjaga keamanan data pribadi. Dengan memahami risiko yang ada dan menerapkan kebiasaan digital yang aman, setiap pengguna dapat mengurangi kemungkinan menjadi korban pencurian data, penipuan daring, maupun kejahatan siber lainnya.",
+  "image": "file/edu-1.png",
+  "readTime": "Kategori Edukasi",
+  "updated": "2026-08-01",
+  "tags": [
+    "Penipuan",
+    "Tautan",
+    "Media Sosial",
+    "WhatsApp",
+    "Scam"
+  ],
+  "sections": [
+    {
+      "id": "caranya",
+      "heading": "Cara mengatasi",
+      "body": "Gunakan Tautan Atau URL resmi\nJangan ketuk sembarangan selain pihak resmi\nCek Domain tautan tersebut contoh: com, id, go.id"
+    },
+    {
+      "id": "entry",
+      "heading": "",
+      "body": ""
+    }
+  ]
+}
+ ]
+}
